@@ -1,0 +1,17 @@
+{
+  "name": "pi-orchestrator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pi Extension: Figmaデザインからwebフロントエンドコードを自動生成するマルチエージェントシステム",
+  "scripts": {
+    "start": "bun run src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "^0.53.0",
+    "@mariozechner/pi-ai": "^0.53.0",
+    "@mariozechner/pi-agent-core": "^0.53.0",
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
